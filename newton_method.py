@@ -1,13 +1,11 @@
 # step 1: 1st drivative
 
-def derivative(f, x):
-    h = 0.00001
+def derivative(f, x, h = 1e-5): # moved h and convert the number to scientific notation.
     return (f(x + h) - f(x)) / h
 
 # second derivative
 
-def second_derivative(f, x):
-    h = 0.00001
+def second_derivative(f, x, h = 1e-5):
     return (derivative(f, x + h) - derivative(f, x)) / h
 
 # step 3: next x value define
