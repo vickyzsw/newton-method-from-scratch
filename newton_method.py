@@ -1,7 +1,7 @@
 # step 1: 1st drivative
 
 def derivative(f, x, h = 1e-5): # moved h and convert the number to scientific notation.
-    return (f(x + h) - f(x)) / h
+    return (f(x + h) - f(x - h)) / 2 * h #use central-difference method
 
 # second derivative
 
